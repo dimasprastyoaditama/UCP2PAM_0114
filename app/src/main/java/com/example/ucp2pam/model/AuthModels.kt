@@ -27,7 +27,7 @@ data class LoginResponse(
 }
 
 data class RegisterRequest(
-    @SerializedName("nama", alternate = ["name", "username"])
+    @SerializedName("username", alternate = ["nama", "name"])
     val nama: String,
 
     @SerializedName("email")
@@ -50,7 +50,7 @@ data class RegisterResponse(
 
 data class UserData(
     @SerializedName("id")
-    val id: Int = 0,
+    val id: String = "",
 
     @SerializedName("nama", alternate = ["username", "name"])
     val nama: String = "",
