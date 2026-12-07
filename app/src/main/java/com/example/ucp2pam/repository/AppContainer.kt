@@ -16,8 +16,7 @@ interface AppContainer {
 
 class DefaultAppContainer(context: Context) : AppContainer {
 
-    // 10.0.2.2 mengarah ke localhost komputer dari Emulator Android
-    private val baseUrl = "http://10.0.2.2:3000/api/v1/"
+    private val baseUrl = "http://localhost:3000/api/v1/"
 
     private val tokenManager = TokenManager(context)
 
